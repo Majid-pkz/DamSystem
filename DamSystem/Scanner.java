@@ -1,6 +1,6 @@
 package DamSystem;
 
-import static exemplar.TokenType.*;
+import static DamSystem.TokenType.*;
 
 import java.util.ArrayList;
 import java.util.HashMap;

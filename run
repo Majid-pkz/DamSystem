@@ -1,1 +1,1 @@
-java DamSystem.Lox lox/devlins.lox
+java DamSystem.Lox DemoPrograms/devlins.lox

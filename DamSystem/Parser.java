@@ -2,7 +2,7 @@ package DamSystem;
 
 import java.util.List;
 
-import static exemplar.TokenType.*;
+import static DamSystem.TokenType.*;
 
 /**
  * implements the following grammar
